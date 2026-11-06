@@ -11,16 +11,16 @@ This player is designed to be a lightweight, efficient, and user-friendly soluti
 
 ## Shortcuts
 
-Installation and usage instructions can be found in the [Installation](Installation.md) page.
+Installation and usage instructions can be found in the [Installation](Installation) page.
 
-See the first launch guide in [Getting Started](Getting-Started.md) for instructions on how to launch the application and import your music library.
+See the first launch guide in [Getting Started](Getting-Started) for instructions on how to launch the application and import your music library.
 
-See the generic [Features](Features.md) page for a complete list of features.
+See the generic [Features](Features) page for a complete list of features.
 
 ## Advanced Topics
 
 Here are some advanced topics for developers and contributors:
-- [Project Structure](Project-Structure.md): Overview of the project structure, including source code organization and FXML files.
+- [Project Structure](Project-Structure): Overview of the project structure, including source code organization and FXML files.
 
 ## License
 
