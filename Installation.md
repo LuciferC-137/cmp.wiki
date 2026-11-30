@@ -12,6 +12,10 @@ Once your installation is complete, see the starting guide in [Getting Started](
 
 ## Compiling from source
 
+If you could not find a pre-compiled package for your distribution, you can compile it from source.
+
+## Option 1: Compile the DEB/RPM package (Recommended)
+
 The following instructions are for Linux users.
 
 1. Ensure you have the following dependencies installed:
@@ -33,15 +37,12 @@ git clone https://github.com/LuciferC-137/cmp.git
 cd cmp
 ```
 
-Then you can follow one of the following methods:
+Create the `.deb` package:
+```bash
+./gradlew clean jpackage
+```
 
-### Option 1: DEB/RPM Package (Recommended)
-
-Use the provided script to create a `.deb` or `.rpm` package for your distribution.
-
-Each version number must be replaced with the current version of the application (see `gradle.properties`).
-
-Creates the `.deb` package:
+Install the `.deb` package (use appropriate version number):
 ```bash
 sudo dpkg -i build/jpackage/cmp_1.0.0_amd64.deb
 ```
@@ -51,12 +52,17 @@ If there are missing dependencies, you can fix them with:
 sudo apt-get install -f
 ```
 
-Creates the `.rpm` package:
+Alternatively, you can create the `.rpm` package using:
+```bash
+./gradlew clean jpackage -PinstallerType=rpm
+```
+
+Install the `.rpm` package:
 ```bash
 sudo rpm -i build/jpackage/cmp-1.0.0-1.x86_64.rpm
 ```
 
-### Option 2: Desktop Integration (Faster)
+## Option 2: Desktop Integration (Faster)
 
 Creates the application image and registers it in your Linux desktop:
 
@@ -70,7 +76,7 @@ This creates:
 
 The application will appear in your application menu.
 
-### Option 3: Application Image (Not system-wide)
+## Option 3: Application Image (Not system-wide)
 
 Creates a self-contained application folder with embedded JRE:
 
